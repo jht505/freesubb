@@ -16,16 +16,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 206.1.96.242
+  port: 4050
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 168.222.66.15
 proxy-groups:
 - name: PROXIES
   type: select
